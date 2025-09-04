@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak Kami - WastEnergy</title>
+    <link rel="stylesheet" href="../css/contact.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container navbar-container">
+        <div class="navbar-logo">
+          <a href="index.html">
+            <img src="../assets/logo.jpg" alt="WastEnergy Logo" />
+          </a>
+        </div>
+        <div class="menu-toggle" id="mobile-menu">☰</div>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#home">Beranda</a></li>
+          <li><a href="index.html#about">Tentang Kami</a></li>
+          <li><a href="index.html#services">Layanan</a></li>
+          <li><a href="index.html#why-us">Keunggulan</a></li>
+          <li><a href="index.html#news">Berita</a></li>
+          <li><a href="#contact" class="active">Kontak</a></li>
+          <li><a href="layanan.html" class="btn">Pesan Layanan</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Back Button -->
+    <div class="back-button">
+      <a href="index.html" class="back-btn"> <span>←</span> Kembali </a>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>Kontak Kami</h2>
+        <div class="contact-grid">
+          <div class="contact-info non-selectable">
+            <h3>Informasi Kontak</h3>
+            <p><i>📍</i> Jl. Morgan No. 45, Makassar, Indonesia</p>
+            <p><i>📞</i> (+62) 8575-7106-358</p>
+            <p><i>✉️</i> info@wastenergy.id</p>
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4273.6829908686195!2d119.43348887530432!3d-5.168842994808561!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dbee291f084750b%3A0xa4f4abfdff834d4b!2sMakassar%20State%20University%20(UNM)!5e1!3m2!1sen!2sid!4v1747231450464!5m2!1sen!2sid"
+                width="600"
+                height="450"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+          <div class="contact-form">
+            <h3>Kirim Pesan</h3>
+            <form id="contactForm" onsubmit="submitForm(event, 'contactForm')">
+              <div class="form-group">
+                <label for="name">Nama Lengkap</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="Masukkan nama lengkap"
+                  aria-label="Nama Lengkap"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="contoh@domain.com"
+                  aria-label="Email"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="phone">Nomor Telepon</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  autocomplete="tel"
+                  placeholder="081234567890"
+                  aria-label="Nomor Telepon"
+                  inputmode="numeric"
+                  pattern="[0-9]+"
+                  oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+                />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subjek</label>
+                <select
+                  id="subject"
+                  name="subject"
+                  aria-label="Subjek"
+                  required
+                >
+                  <option value="">Pilih subjek...</option>
+                  <option value="info">Informasi Umum</option>
+                  <option value="service">Pertanyaan tentang Layanan</option>
+                  <option value="partnership">Kemitraan</option>
+                  <option value="other">Lainnya</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Pesan</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Tulis pesan Anda"
+                  aria-label="Pesan"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn">Kirim Pesan</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column non-selectable">
+            <h3>Tentang WastEnergy</h3>
+            <p>
+              WastEnergy adalah perusahaan energi terbarukan yang berfokus pada
+              pengolahan limbah menjadi sumber energi yang bermanfaat untuk masa
+              depan yang lebih bersih dan berkelanjutan.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h3>Layanan Kami</h3>
+            <a href="index.html#services">Instalasi Sistem Biogas</a>
+            <a href="index.html#services">Pengolahan Limbah Industri</a>
+            <a href="index.html#services">Pembangkit Listrik Tenaga Sampah</a>
+          </div>
+          <div class="footer-column non-selectable">
+            <h3>Kontak</h3>
+            <p>Jl. Morgan No. 45</p>
+            <p>Makassar, Indonesia</p>
+            <p>Email: info@wastenergy.id</p>
+            <p>Telepon: (+62) 8575-7106-358</p>
+          </div>
+          <div class="footer-column">
+            <h3>Ikuti Kami</h3>
+            <div class="social-links">
+              <a
+                href="https://web.facebook.com/indal.awalaikal.5"
+                aria-label="Facebook"
+              >
+                <img
+                  src="../assets/fb.png"
+                  alt="Facebook"
+                  width="24"
+                  height="24"
+                />
+              </a>
+              <a href="https://x.com/awalaikal05" aria-label="Twitter">
+                <img src="../assets/x.png" alt="X" width="24" height="24" />
+              </a>
+              <a
+                href="https://www.instagram.com/indal.awalaikal/"
+                aria-label="Instagram"
+              >
+                <img
+                  src="../assets/ig.png"
+                  alt="Instagram"
+                  width="24"
+                  height="24"
+                />
+              </a>
+              <a
+                href="https://www.linkedin.com/in/indal-awalaikal/"
+                aria-label="LinkedIn"
+              >
+                <img
+                  src="../assets/in.png"
+                  alt="LinkedIn"
+                  width="24"
+                  height="24"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom non-selectable">
+          <p>© 2023 WastEnergy. Semua Hak Dilindungi.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile Menu Toggle
+      const menuToggle = document.getElementById("mobile-menu");
+      const navLinks = document.getElementById("nav-links");
+
+      menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+
+      // Close mobile menu when clicking on a link
+      document.querySelectorAll(".nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("active");
+        });
+      });
+
+      // Close mobile menu on resize
+      window.addEventListener("resize", () => {
+        if (window.innerWidth > 768) {
+          navLinks.classList.remove("active");
+        }
+      });
+
+      // Form Submission
+      function submitForm(event, formId) {
+        event.preventDefault();
+        const form = document.getElementById(formId);
+        alert("Terima kasih! Pesan Anda telah berhasil dikirim.");
+        form.reset();
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WastEnergy - Layanan</title>
+    <link rel="stylesheet" href="../css/layanan.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container navbar-container">
+        <div class="navbar-logo">
+          <a href="index.html">
+            <img src="../assets/logo.jpg" alt="WastEnergy Logo" />
+          </a>
+        </div>
+        <div class="menu-toggle" id="mobile-menu">☰</div>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="index.html#about">Tentang Kami</a></li>
+          <li><a href="index.html#services">Layanan</a></li>
+          <li><a href="index.html#why-us">Keunggulan</a></li>
+          <li><a href="index.html#news">Berita</a></li>
+          <li><a href="contact.html">Kontak</a></li>
+          <li><a href="#service-order" class="btn">Pesan Layanan</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Back Button -->
+    <div class="back-button">
+      <a href="index.html" class="back-btn">
+        <span>←</span> Kembali
+      </a>
+    </div>
+
+    <!-- Service Header -->
+    <section class="service-header">
+      <div class="container">
+        <h1>Layanan WastEnergy</h1>
+        <p>Solusi energi terbarukan untuk masa depan yang berkelanjutan</p>
+      </div>
+    </section>
+
+    <!-- Services Detail -->
+    <section class="services-detail">
+      <div class="container">
+        <div class="service-item">
+          <div class="service-icon">♻️</div>
+          <div class="service-content">
+            <h2>Instalasi Sistem Biogas</h2>
+            <p>
+              Teknologi biogas WastEnergy mengkonversi limbah organik menjadi energi 
+              terbarukan yang dapat digunakan untuk memasak, listrik, dan bahan bakar. 
+              Sistem ini ideal untuk peternakan, industri makanan, dan permukiman 
+              dengan limbah organik yang signifikan.
+            </p>
+            <ul class="service-features">
+              <li>Digester biogas dengan teknologi terbaru</li>
+              <li>Sistem pemurnian biogas terintegrasi</li>
+              <li>Pengolahan limbah organik menjadi pupuk berkualitas</li>
+              <li>Instalasi dan perawatan berkala</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">🏭</div>
+          <div class="service-content">
+            <h2>Pengolahan Limbah Industri</h2>
+            <p>
+              Solusi pengolahan limbah industri kami membantu mengurangi dampak 
+              lingkungan sambil menghasilkan energi terbarukan. Sistem ini cocok 
+              untuk industri manufaktur, pabrik pengolahan makanan, dan industri 
+              dengan limbah cair dan organik.
+            </p>
+            <ul class="service-features">
+              <li>Pengolahan limbah cair industri</li>
+              <li>Sistem konversi limbah menjadi energi</li>
+              <li>Teknologi pengurangan emisi karbon</li>
+              <li>Solusi sesuai regulasi lingkungan</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">💡</div>
+          <div class="service-content">
+            <h2>Pembangkit Listrik Tenaga Sampah</h2>
+            <p>
+              Teknologi PLTSa kami mengubah sampah perkotaan menjadi listrik melalui 
+              proses insinerasi dan konversi energi. Solusi ini ideal untuk pemerintah 
+              daerah, perusahaan pengelola sampah, dan kawasan industri.
+            </p>
+            <ul class="service-features">
+              <li>Sistem pengelolaan sampah terintegrasi</li>
+              <li>Konversi sampah menjadi energi listrik</li>
+              <li>Teknologi pengurangan volume sampah hingga 90%</li>
+              <li>Sistem kontrol emisi canggih</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section class="service-order" id="service-order">
+      <div class="container">
+        <h2>Pesan Layanan</h2>
+        <form
+          class="order-form"
+          id="serviceOrderForm"
+          onsubmit="submitForm(event, 'serviceOrderForm')"
+        >
+          <div class="form-row">
+            <div class="form-group">
+              <label for="order-name">Nama Lengkap</label>
+              <input
+                type="text"
+                id="order-name"
+                name="order-name"
+                autocomplete="name"
+                placeholder="Masukkan nama lengkap"
+                aria-label="Nama Lengkap"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="order-company">Nama Perusahaan (jika ada)</label>
+              <input
+                type="text"
+                id="order-company"
+                name="order-company"
+                autocomplete="organization"
+                placeholder="Masukkan nama perusahaan"
+                aria-label="Nama Perusahaan"
+              />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="order-email">Email</label>
+              <input
+                type="email"
+                id="order-email"
+                name="order-email"
+                autocomplete="email"
+                placeholder="contoh@domain.com"
+                aria-label="Email"
+                required
+              />
+            </div>
+                          <div class="form-group">
+                <label for="phone">Nomor Telepon</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  autocomplete="tel"
+                  placeholder="081234567890"
+                  aria-label="Nomor Telepon"
+                  inputmode="numeric"
+                  pattern="[0-9]+"
+                  oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+                />
+              </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="order-service">Layanan yang Diminati</label>
+              <select
+                id="order-service"
+                name="order-service"
+                aria-label="Layanan yang Diminati"
+                required
+              >
+                <option value="">Pilih layanan...</option>
+                <option value="biogas">Instalasi Sistem Biogas</option>
+                <option value="waste">Pengolahan Limbah Industri</option>
+                <option value="pltsa">Pembangkit Listrik Tenaga Sampah</option>
+                <option value="consultation">Konsultasi</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="order-location">Lokasi Proyek</label>
+              <input
+                type="text"
+                id="order-location"
+                name="order-location"
+                autocomplete="address"
+                placeholder="Masukkan lokasi proyek"
+                aria-label="Lokasi Proyek"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="order-details">Detail Tambahan</label>
+            <textarea
+              id="order-details"
+              name="order-details"
+              placeholder="Jelaskan kebutuhan Anda secara spesifik"
+              aria-label="Detail Tambahan"
+              rows="5"
+            ></textarea>
+          </div>
+
+          <div class="form-action">
+            <button type="submit" class="btn btn-large">Kirim Permintaan</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column non-selectable">
+            <h3>Tentang WastEnergy</h3>
+            <p>
+              WastEnergy adalah perusahaan energi terbarukan yang berfokus pada
+              pengolahan limbah menjadi sumber energi yang bermanfaat untuk masa
+              depan yang lebih bersih dan berkelanjutan.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h3>Layanan Kami</h3>
+            <a href="services.html">Instalasi Sistem Biogas</a>
+            <a href="services.html">Pengolahan Limbah Industri</a>
+            <a href="services.html">Pembangkit Listrik Tenaga Sampah</a>
+          </div>
+          <div class="footer-column non-selectable">
+            <h3>Kontak</h3>
+            <p>Jl. Morgan No. 45</p>
+            <p>Makassar, Indonesia</p>
+            <p>Email: info@wastenergy.id</p>
+            <p>Telepon: (+62) 8575-7106-358</p>
+          </div>
+          <div class="footer-column">
+            <h3>Ikuti Kami</h3>
+            <div class="social-links">
+              <a
+                href="https://web.facebook.com/indal.awalaikal.5"
+                aria-label="Facebook"
+              >
+                <img
+                  src="../assets/fb.png"
+                  alt="Facebook"
+                  width="24"
+                  height="24"
+                />
+              </a>
+              <a href="https://x.com/awalaikal05" aria-label="Twitter">
+                <img src="../assets/x.png" alt="X" width="24" height="24" />
+              </a>
+              <a
+                href="https://www.instagram.com/indal.awalaikal/"
+                aria-label="Instagram"
+              >
+                <img
+                  src="../assets/ig.png"
+                  alt="Instagram"
+                  width="24"
+                  height="24"
+                />
+              </a>
+              <a
+                href="https://www.linkedin.com/in/indal-awalaikal/"
+                aria-label="LinkedIn"
+              >
+                <img
+                  src="../assets/in.png"
+                  alt="LinkedIn"
+                  width="24"
+                  height="24"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom non-selectable">
+          <p>© 2023 WastEnergy. Semua Hak Dilindungi.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile Menu Toggle
+      const menuToggle = document.getElementById("mobile-menu");
+      const navLinks = document.getElementById("nav-links");
+
+      menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+
+      // Close mobile menu when clicking on a link
+      document.querySelectorAll(".nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("active");
+        });
+      });
+
+      // Form Submission
+      function submitForm(event, formId) {
+        event.preventDefault();
+        const form = document.getElementById(formId);
+        alert("Terima kasih! Permintaan layanan Anda telah berhasil dikirim.");
+        form.reset();
+      }
+    </script>
+  </body>
+</html>
